@@ -2,8 +2,7 @@
 // File: src/main.rs
 // Description: Command line argument parsing and process exit status.
 // Author: Jan Alexandr Kopřiva
-// License: MIT
-
+// License: AGPL-3.0-or-later
 use std::path::PathBuf;
 use xml_combiner::{combine, log, Options, Report};
 

@@ -2,8 +2,7 @@
 // File: tests/core.rs
 // Description: Equivalents of the original tests and regression coverage.
 // Author: Jan Alexandr Kopřiva
-// License: MIT
-
+// License: AGPL-3.0-or-later
 use std::{
     fs,
     path::{Path, PathBuf},

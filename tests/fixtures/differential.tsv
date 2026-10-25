@@ -2,7 +2,7 @@
 # File: tests/fixtures/differential.tsv
 # Description: Exact local Python 3.11 CLI observations and reviewed Rust expectations.
 # Author: Jan Alexandr Kopřiva
-# License: MIT
+# License: AGPL-3.0-or-later
 # Columns: case, mode, input hex, Python exit, Python output hex, Rust exit, Rust output hex, disposition.
 # A dash means empty input or absent output. No live web resources were requested.
 empty	normal	-	0	3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d277574662d38273f3e0a3c636f6d62696e6564202f3e	0	3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d277574662d38273f3e0a3c636f6d62696e6564202f3e	compatible

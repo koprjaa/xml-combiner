@@ -2,8 +2,7 @@
 // File: tests/differential.rs
 // Description: Replay original Python observations against the Rust CLI.
 // Author: Jan Alexandr Kopřiva
-// License: MIT
-
+// License: AGPL-3.0-or-later
 use std::{fs, process::Command};
 
 fn decode(hex: &str) -> Vec<u8> {

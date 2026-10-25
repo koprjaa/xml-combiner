@@ -2,8 +2,7 @@
 // File: src/lib.rs
 // Description: XML parsing, namespace reconciliation, and incremental combination.
 // Author: Jan Alexandr Kopřiva
-// License: MIT
-
+// License: AGPL-3.0-or-later
 use quick_xml::{events::Event, Reader};
 use std::collections::{BTreeMap, HashSet};
 use std::fs::{self, File};

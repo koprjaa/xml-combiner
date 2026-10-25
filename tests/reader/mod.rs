@@ -2,7 +2,7 @@
 // File: tests/reader/mod.rs
 // Description: Verify that parser read errors remain eligible for retries.
 // Author: Jan Alexandr Kopřiva
-// License: MIT
+// License: AGPL-3.0-or-later
 use super::*;
 
 #[test]
