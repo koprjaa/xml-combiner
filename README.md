@@ -20,7 +20,7 @@ Install a current stable Rust toolchain, then build from the repository director
 cargo build --release
 ```
 
-The executable is `target/release/xml-combiner` (`target/release/xml-combiner.exe` on Windows). No environment variables are required.
+The executable is `target/release/xml-combiner` (`target/release/xml-combiner.exe` on Windows).
 
 ## Use
 
